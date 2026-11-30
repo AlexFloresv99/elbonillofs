@@ -142,6 +142,33 @@
     },
     {
       "posicion": 6,
+      "equipo": "C.D. Quintanar F.S. Biopastis",
+      "puntos": 10,
+      "casa": {
+        "jugados": 3,
+        "ganados": 2,
+        "empatados": 0,
+        "perdidos": 1
+      },
+      "fuera": {
+        "jugados": 3,
+        "ganados": 1,
+        "empatados": 1,
+        "perdidos": 1
+      },
+      "golesFavor": 23,
+      "golesContra": 18,
+      "ultimos": [
+        "P",
+        "G",
+        "P",
+        "E",
+        "G"
+      ],
+      "puntosSancion": 0
+    },
+    {
+      "posicion": 7,
       "equipo": "U.D. Albacete Futsal \"B\"",
       "puntos": 10,
       "casa": {
@@ -164,33 +191,6 @@
         "G",
         "E",
         "G"
-      ],
-      "puntosSancion": 0
-    },
-    {
-      "posicion": 7,
-      "equipo": "C.D. Quintanar F.S. Biopastis",
-      "puntos": 7,
-      "casa": {
-        "jugados": 3,
-        "ganados": 2,
-        "empatados": 0,
-        "perdidos": 1
-      },
-      "fuera": {
-        "jugados": 2,
-        "ganados": 0,
-        "empatados": 1,
-        "perdidos": 1
-      },
-      "golesFavor": 17,
-      "golesContra": 14,
-      "ultimos": [
-        "G",
-        "P",
-        "G",
-        "P",
-        "E"
       ],
       "puntosSancion": 0
     },
@@ -253,10 +253,10 @@
       "equipo": "Balazote F.S.",
       "puntos": 6,
       "casa": {
-        "jugados": 2,
+        "jugados": 3,
         "ganados": 1,
         "empatados": 0,
-        "perdidos": 1
+        "perdidos": 2
       },
       "fuera": {
         "jugados": 3,
@@ -264,14 +264,14 @@
         "empatados": 0,
         "perdidos": 2
       },
-      "golesFavor": 12,
-      "golesContra": 18,
+      "golesFavor": 16,
+      "golesContra": 24,
       "ultimos": [
         "P",
         "P",
-        "P",
         "G",
-        "G"
+        "G",
+        "P"
       ],
       "puntosSancion": 0
     },
