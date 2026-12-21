@@ -1,14 +1,14 @@
 {
   "competicion": "Primera Autonómica Sala, Grupo 3",
   "temporada": "2026-27",
-  "jornada": 8,
-  "fechaJornada": "2026-12-12",
-  "fuente": "https://www.ffcm.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codjornada=8&codcompeticion=22916226&codgrupo=23193709",
+  "jornada": 9,
+  "fechaJornada": "2026-12-19",
+  "fuente": "https://www.ffcm.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codjornada=9&codcompeticion=22916226&codgrupo=23193709",
   "equipos": [
     {
       "posicion": 1,
       "equipo": "Fútbol Sala Quintanar del Rey",
-      "puntos": 21,
+      "puntos": 24,
       "casa": {
         "jugados": 4,
         "ganados": 4,
@@ -16,13 +16,13 @@
         "perdidos": 0
       },
       "fuera": {
-        "jugados": 3,
-        "ganados": 3,
+        "jugados": 4,
+        "ganados": 4,
         "empatados": 0,
         "perdidos": 0
       },
-      "golesFavor": 40,
-      "golesContra": 19,
+      "golesFavor": 46,
+      "golesContra": 23,
       "ultimos": [
         "G",
         "G",
@@ -35,7 +35,7 @@
     {
       "posicion": 2,
       "equipo": "C.D. El Pedernoso",
-      "puntos": 17,
+      "puntos": 20,
       "casa": {
         "jugados": 4,
         "ganados": 3,
@@ -43,29 +43,29 @@
         "perdidos": 0
       },
       "fuera": {
-        "jugados": 4,
-        "ganados": 2,
+        "jugados": 5,
+        "ganados": 3,
         "empatados": 1,
         "perdidos": 1
       },
-      "golesFavor": 33,
-      "golesContra": 15,
+      "golesFavor": 38,
+      "golesContra": 18,
       "ultimos": [
-        "G",
         "P",
         "G",
         "G",
-        "E"
+        "E",
+        "G"
       ],
       "puntosSancion": 0
     },
     {
       "posicion": 3,
       "equipo": "Almantour Rado Pakolo F.S.",
-      "puntos": 13,
+      "puntos": 16,
       "casa": {
-        "jugados": 3,
-        "ganados": 3,
+        "jugados": 4,
+        "ganados": 4,
         "empatados": 0,
         "perdidos": 0
       },
@@ -75,19 +75,73 @@
         "empatados": 1,
         "perdidos": 2
       },
-      "golesFavor": 33,
+      "golesFavor": 37,
       "golesContra": 24,
       "ultimos": [
-        "G",
         "P",
         "G",
         "E",
-        "P"
+        "P",
+        "G"
       ],
       "puntosSancion": 0
     },
     {
       "posicion": 4,
+      "equipo": "C.D. Peñas de San Pedro",
+      "puntos": 16,
+      "casa": {
+        "jugados": 5,
+        "ganados": 4,
+        "empatados": 0,
+        "perdidos": 1
+      },
+      "fuera": {
+        "jugados": 4,
+        "ganados": 1,
+        "empatados": 1,
+        "perdidos": 2
+      },
+      "golesFavor": 30,
+      "golesContra": 22,
+      "ultimos": [
+        "G",
+        "P",
+        "G",
+        "E",
+        "G"
+      ],
+      "puntosSancion": 0
+    },
+    {
+      "posicion": 5,
+      "equipo": "C.D. Quintanar F.S. Biopastis",
+      "puntos": 14,
+      "casa": {
+        "jugados": 4,
+        "ganados": 2,
+        "empatados": 1,
+        "perdidos": 1
+      },
+      "fuera": {
+        "jugados": 4,
+        "ganados": 2,
+        "empatados": 1,
+        "perdidos": 1
+      },
+      "golesFavor": 38,
+      "golesContra": 25,
+      "ultimos": [
+        "P",
+        "E",
+        "G",
+        "E",
+        "G"
+      ],
+      "puntosSancion": 0
+    },
+    {
+      "posicion": 6,
       "equipo": "El Bonillo F.S.",
       "puntos": 12,
       "casa": {
@@ -97,73 +151,19 @@
         "perdidos": 0
       },
       "fuera": {
-        "jugados": 3,
-        "ganados": 1,
-        "empatados": 1,
-        "perdidos": 1
-      },
-      "golesFavor": 27,
-      "golesContra": 21,
-      "ultimos": [
-        "E",
-        "G",
-        "P",
-        "E",
-        "E"
-      ],
-      "puntosSancion": 0
-    },
-    {
-      "posicion": 5,
-      "equipo": "C.D. Peñas de San Pedro",
-      "puntos": 13,
-      "casa": {
-        "jugados": 4,
-        "ganados": 3,
-        "empatados": 0,
-        "perdidos": 1
-      },
-      "fuera": {
         "jugados": 4,
         "ganados": 1,
         "empatados": 1,
         "perdidos": 2
       },
-      "golesFavor": 26,
-      "golesContra": 20,
-      "ultimos": [
-        "G",
-        "G",
-        "P",
-        "G",
-        "E"
-      ],
-      "puntosSancion": 0
-    },
-    {
-      "posicion": 6,
-      "equipo": "C.D. Quintanar F.S. Biopastis",
-      "puntos": 11,
-      "casa": {
-        "jugados": 4,
-        "ganados": 2,
-        "empatados": 1,
-        "perdidos": 1
-      },
-      "fuera": {
-        "jugados": 3,
-        "ganados": 1,
-        "empatados": 1,
-        "perdidos": 1
-      },
       "golesFavor": 28,
-      "golesContra": 23,
+      "golesContra": 26,
       "ultimos": [
         "G",
         "P",
         "E",
-        "G",
-        "E"
+        "E",
+        "P"
       ],
       "puntosSancion": 0
     },
@@ -172,10 +172,10 @@
       "equipo": "Balneario de Benito Villanueva Futsal",
       "puntos": 12,
       "casa": {
-        "jugados": 4,
+        "jugados": 5,
         "ganados": 3,
         "empatados": 0,
-        "perdidos": 1
+        "perdidos": 2
       },
       "fuera": {
         "jugados": 4,
@@ -183,14 +183,14 @@
         "empatados": 0,
         "perdidos": 3
       },
-      "golesFavor": 29,
-      "golesContra": 29,
+      "golesFavor": 32,
+      "golesContra": 34,
       "ultimos": [
-        "G",
         "P",
         "G",
         "P",
-        "G"
+        "G",
+        "P"
       ],
       "puntosSancion": 0
     },
@@ -199,10 +199,10 @@
       "equipo": "C.D. Teatinos F.S.",
       "puntos": 9,
       "casa": {
-        "jugados": 4,
+        "jugados": 5,
         "ganados": 3,
         "empatados": 0,
-        "perdidos": 1
+        "perdidos": 2
       },
       "fuera": {
         "jugados": 3,
@@ -210,12 +210,12 @@
         "empatados": 0,
         "perdidos": 3
       },
-      "golesFavor": 17,
-      "golesContra": 22,
+      "golesFavor": 21,
+      "golesContra": 28,
       "ultimos": [
-        "G",
         "P",
         "G",
+        "P",
         "P",
         "P"
       ],
@@ -223,6 +223,33 @@
     },
     {
       "posicion": 9,
+      "equipo": "Balazote F.S.",
+      "puntos": 9,
+      "casa": {
+        "jugados": 4,
+        "ganados": 2,
+        "empatados": 0,
+        "perdidos": 2
+      },
+      "fuera": {
+        "jugados": 4,
+        "ganados": 1,
+        "empatados": 0,
+        "perdidos": 3
+      },
+      "golesFavor": 24,
+      "golesContra": 29,
+      "ultimos": [
+        "G",
+        "G",
+        "P",
+        "P",
+        "G"
+      ],
+      "puntosSancion": 0
+    },
+    {
+      "posicion": 10,
       "equipo": "U.D. Albacete Futsal \"B\"",
       "puntos": 10,
       "casa": {
@@ -232,43 +259,16 @@
         "perdidos": 1
       },
       "fuera": {
-        "jugados": 5,
+        "jugados": 6,
         "ganados": 2,
         "empatados": 0,
-        "perdidos": 3
+        "perdidos": 4
       },
-      "golesFavor": 32,
-      "golesContra": 29,
+      "golesFavor": 34,
+      "golesContra": 33,
       "ultimos": [
-        "P",
         "G",
         "E",
-        "G",
-        "P"
-      ],
-      "puntosSancion": 0
-    },
-    {
-      "posicion": 10,
-      "equipo": "Balazote F.S.",
-      "puntos": 6,
-      "casa": {
-        "jugados": 3,
-        "ganados": 1,
-        "empatados": 0,
-        "perdidos": 2
-      },
-      "fuera": {
-        "jugados": 4,
-        "ganados": 1,
-        "empatados": 0,
-        "perdidos": 3
-      },
-      "golesFavor": 19,
-      "golesContra": 28,
-      "ultimos": [
-        "P",
-        "G",
         "G",
         "P",
         "P"
@@ -313,19 +313,19 @@
         "perdidos": 1
       },
       "fuera": {
-        "jugados": 4,
+        "jugados": 5,
         "ganados": 0,
         "empatados": 1,
-        "perdidos": 3
+        "perdidos": 4
       },
       "golesFavor": 16,
-      "golesContra": 17,
+      "golesContra": 21,
       "ultimos": [
         "P",
-        "P",
         "E",
         "E",
-        "G"
+        "G",
+        "P"
       ],
       "puntosSancion": 0
     },
@@ -334,10 +334,10 @@
       "equipo": "Tobarra F.S.",
       "puntos": 3,
       "casa": {
-        "jugados": 4,
+        "jugados": 5,
         "ganados": 1,
         "empatados": 0,
-        "perdidos": 3
+        "perdidos": 4
       },
       "fuera": {
         "jugados": 3,
@@ -345,8 +345,8 @@
         "empatados": 0,
         "perdidos": 3
       },
-      "golesFavor": 10,
-      "golesContra": 52,
+      "golesFavor": 12,
+      "golesContra": 62,
       "ultimos": [
         "P",
         "P",
